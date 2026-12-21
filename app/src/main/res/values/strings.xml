@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">AirBridge</string>
+
+    <!-- Navigation -->
+    <string name="nav_connect">Connect</string>
+    <string name="nav_send">Send</string>
+    <string name="nav_history">History</string>
+
+    <!-- Top bar & status -->
+    <string name="status_live">Live on Wi-Fi</string>
+    <string name="status_stopped">Server paused</string>
+    <string name="status_no_wifi">No local network</string>
+    <string name="status_starting">Starting server…</string>
+    <string name="device_subtitle">iPhone 5s • iOS 12 ready</string>
+
+    <!-- Connect screen -->
+    <string name="connect_hero_label">OPEN ON IPHONE 5S SAFARI</string>
+    <string name="connect_copy_url">Copy link</string>
+    <string name="connect_copied">Link copied</string>
+    <string name="connect_share_url">Share link</string>
+    <string name="connect_share_chooser">Send AirBridge link</string>
+    <string name="connect_qr_hint">Point your iPhone 5s Camera at this code, then tap the Safari banner.</string>
+    <string name="connect_qr_desc">QR code for local transfer address</string>
+    <string name="connect_start_server">Start Server</string>
+    <string name="connect_stop_server">Stop Server</string>
+    <string name="connect_no_wifi_title">Connect to Wi-Fi or Hotspot</string>
+    <string name="connect_no_wifi_body">Join the same Wi-Fi network as your iPhone 5s, or turn on Mobile Hotspot on either device, then tap Retry.</string>
+    <string name="connect_retry">Retry</string>
+    <string name="connect_pin_title">4-digit access PIN</string>
+    <string name="connect_pin_subtitle">Ask Safari for a code before transferring</string>
+    <string name="connect_pin_regenerate">New PIN</string>
+    <string name="connect_active_transfer">Active transfer</string>
+    <string name="connect_receiving">Receiving</string>
+    <string name="connect_sending">Sending</string>
+    <string name="connect_tips_title">iPhone 5s quick setup</string>
+    <string name="connect_tips_step1">1. Keep both phones on the same Wi-Fi or Hotspot.</string>
+    <string name="connect_tips_step2">2. Open the Camera app on iPhone 5s and scan the QR code above.</string>
+    <string name="connect_tips_step3">3. Tap the Safari banner to send photos, videos, files, or notes—no iOS app required.</string>
+    <string name="connect_tips_step4">4. Keep this screen open or allow notifications for large background transfers.</string>
+    <string name="connect_bonjour_badge">Bonjour: airbridge.local</string>
+    <string name="connect_stats_queued">Queued</string>
+    <string name="connect_stats_received">Received</string>
+    <string name="connect_stats_sent">Sent</string>
+
+    <!-- Send screen -->
+    <string name="send_title">Ready to send</string>
+    <string name="send_subtitle">Files added here appear instantly on your iPhone 5s.</string>
+    <string name="send_add_photos">Add Photos</string>
+    <string name="send_add_files">Add Files</string>
+    <string name="send_add_note">Send Note</string>
+    <string name="send_empty_title">Queue is empty</string>
+    <string name="send_empty_body">Pick photos, videos, PDFs, or any file from this phone. Your iPhone 5s can download them right from Safari.</string>
+    <string name="send_notes_header">Shared notes</string>
+    <string name="send_files_header">Shared files</string>
+    <string name="send_remove">Remove</string>
+    <string name="send_clear_all">Clear all</string>
+    <string name="send_note_dialog_title">Send text or link</string>
+    <string name="send_note_placeholder">Paste a URL, Wi-Fi password, or message…</string>
+    <string name="send_note_confirm">Share to iPhone</string>
+    <string name="send_note_cancel">Cancel</string>
+    <string name="send_added_files">Added %1$d item(s) to queue</string>
+    <string name="send_note_added">Note ready for iPhone 5s</string>
+    <string name="send_copy_note">Copy note</string>
+    <string name="send_downloads_count">%1$d downloads</string>
+
+    <!-- History screen -->
+    <string name="history_title">Transfer history</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_received">Received</string>
+    <string name="history_filter_sent">Sent</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_clear_title">Clear transfer history?</string>
+    <string name="history_clear_body">This removes the log entries from AirBridge. Files already saved to Downloads stay on your phone.</string>
+    <string name="history_confirm_clear">Clear log</string>
+    <string name="history_empty_title">No transfers yet</string>
+    <string name="history_empty_body">Every photo, file, or note sent between Android and your iPhone 5s will be logged here.</string>
+    <string name="history_open">Open</string>
+    <string name="history_share">Share</string>
+    <string name="history_copy">Copy</string>
+    <string name="history_delete">Delete</string>
+    <string name="history_saved_to_downloads">Saved in Downloads/AirBridge</string>
+    <string name="history_open_failed">No app found to open this file</string>
+    <string name="history_direction_received">Received</string>
+    <string name="history_direction_sent">Sent</string>
+    <string name="history_copied_text">Note copied to clipboard</string>
+
+    <!-- Foreground notification -->
+    <string name="notif_channel_name">Local Transfer Server</string>
+    <string name="notif_channel_desc">Keeps AirBridge reachable from your iPhone 5s while transferring files.</string>
+    <string name="notif_server_title">AirBridge is live</string>
+    <string name="notif_server_body">Open %1$s on your iPhone 5s</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_permission_hint">Enable notifications so large uploads continue smoothly in the background.</string>
+    <string name="notif_permission_allow">Allow</string>
+    <string name="notif_permission_dismiss">Not now</string>
+</resources>

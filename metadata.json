@@ -1,0 +1,6 @@
+{
+  "name": "AirBridge",
+  "description": "Send and receive files and notes with an iPhone 5s over your local Wi-Fi network via QR code and Safari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
